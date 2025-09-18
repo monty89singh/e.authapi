@@ -1,0 +1,6 @@
+@e.authapi_HostAddress = http://localhost:5236
+
+GET {{e.authapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
